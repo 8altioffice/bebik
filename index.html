@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Apple Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6752874960">
+
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#6B9AE8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+    <title data-i18n="hero.label">Bebik - Smart Baby Tracker</title>
+    <meta name="description"
+        content="Track breastfeeding, sleep, diapers, and growth with Bebik. The beautiful, easy-to-use baby tracker for modern parents.">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://8altioffice.github.io/bebik/">
+    <meta property="og:title" content="Bebik - Smart Baby Tracker">
+    <meta property="og:description"
+        content="Track feeding, sleep, and growth with elegance. Designed for modern parents.">
+    <meta property="og:image" content="https://8altioffice.github.io/bebik/screenshot_1.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://8altioffice.github.io/bebik/">
+    <meta property="twitter:title" content="Bebik - Smart Baby Tracker">
+    <meta property="twitter:description"
+        content="Track feeding, sleep, and growth with elegance. Designed for modern parents.">
+    <meta property="twitter:image" content="https://8altioffice.github.io/bebik/screenshot_1.jpg">
+
+    <link rel="canonical" href="https://8altioffice.github.io/bebik/">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Bebik - Smart Baby Tracker",
+      "operatingSystem": "iOS",
+      "applicationCategory": "HealthApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://apps.apple.com/us/app/bebik-smart-baby-tracker/id6752874960",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "120"
+      },
+      "description": "Track breastfeeding, sleep, diapers, and growth with Bebik. The beautiful, easy-to-use baby tracker for modern parents."
+    }
+    </script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Bebik</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" aria-label="Menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="nav-links">
+            <a href="#features" class="nav-item" data-i18n="nav.features">Features</a>
+            <a href="#faq" class="nav-item" data-i18n="nav.faq">FAQ</a>
+
+            <div class="nav-icons">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Language Dropdown -->
+                <div class="lang-dropdown">
+                    <button class="icon-btn current-lang">EN</button>
+                    <div class="lang-menu">
+                        <a href="?lang=en" data-lang="en">English</a>
+                        <a href="?lang=tr" data-lang="tr">Türkçe</a>
+                        <a href="?lang=de" data-lang="de">Deutsch</a>
+                        <a href="?lang=es" data-lang="es">Español</a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="mailto:support@bebik.app" class="nav-cta" data-i18n="nav.contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero reveal active">
+        <p class="hero-label" data-i18n="hero.label">Smart Baby Tracker</p>
+        <h1 class="hero-title" data-i18n="hero.title">Parenting Made Simple.</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Track feeding, sleep, and growth with elegance and
+            ease.<br>Designed for modern parents who value clarity.</p>
+
+        <div class="app-buttons">
+            <a href="https://apps.apple.com/us/app/bebik-smart-baby-tracker/id6752874960" class="app-store-btn">
+                <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor">
+                    <path
+                        d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z" />
+                </svg>
+                <div class="btn-text">
+                    <span data-i18n="hero.download_pre">Download on the</span>
+                    <span class="btn-store-name" data-i18n="hero.download_store">App Store</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <img src="screenshot_1.jpg" alt="Bebik App Screenshot - Feeding" class="app-screenshot" loading="lazy"
+                data-i18n-alt="hero.img_alt_1">
+            <img src="screenshot_2.jpg" alt="Bebik App Screenshot - Sleep" class="app-screenshot" loading="lazy"
+                data-i18n-alt="hero.img_alt_2">
+            <img src="screenshot_3.jpg" alt="Bebik App Screenshot - Growth" class="app-screenshot" loading="lazy"
+                data-i18n-alt="hero.img_alt_3">
+        </div>
+    </header>
+
+    <section id="features" class="features reveal">
+        <div class="section-header">
+            <h2 data-i18n="features.title">Why Parents Love Bebik</h2>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3 data-i18n="features.card1_title">Track Everything</h3>
+                <p data-i18n="features.card1_text">From breastfeeding and bottles to diapers and medicines. Log every
+                    important detail of your baby's day with a single tap.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="features.card2_title">Smart Insights</h3>
+                <p data-i18n="features.card2_text">Visualize your baby's routine. View WHO growth percentiles, sleep
+                    patterns, and feeding trends with beautiful charts.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="features.card3_title">Peace of Mind</h3>
+                <p data-i18n="features.card3_text">Secure iCloud sync keeps your data safe and shared across devices.
+                    Use Live Activities to monitor sleep timers at a glance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works reveal">
+        <div class="section-header">
+            <h2 data-i18n="how.title">How It Works</h2>
+        </div>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3 data-i18n="how.step1_title">Tap to Track</h3>
+                <p data-i18n="how.step1_text">Open the app and tap an activity. Start a timer or log a past event
+                    instantly.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3 data-i18n="how.step2_title">See the Pattern</h3>
+                <p data-i18n="how.step2_text">Bebik automatically organizes your data into easy-to-read daily summaries
+                    and timelines.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3 data-i18n="how.step3_title">Grow Together</h3>
+                <p data-i18n="how.step3_text">Watch your baby's progress over time with detailed growth charts and
+                    developmental milestones.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials reveal">
+        <div class="section-header">
+            <h2 data-i18n="testimonials.title">Parents Say</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <p data-i18n="testimonials.t1_text">"Finally a baby tracker that doesn't look cluttered. It's so clean
+                    and easy to use at 3 AM."</p>
+                <cite data-i18n="testimonials.t1_author">— Sarah J.</cite>
+            </div>
+            <div class="testimonial">
+                <p data-i18n="testimonials.t2_text">"The growth charts are amazing. I love seeing the percentile curves
+                    right in the app."</p>
+                <cite data-i18n="testimonials.t2_author">— Mike T.</cite>
+            </div>
+            <div class="testimonial">
+                <p data-i18n="testimonials.t3_text">"Live Activities for sleep timer is a game changer. I just glance at
+                    my phone to see how long she's been asleep."</p>
+                <cite data-i18n="testimonials.t3_author">— Emily R.</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq reveal">
+        <div class="section-header">
+            <h2 data-i18n="faq.title">FAQ</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3 data-i18n="faq.q1">Is Bebik free?</h3>
+                <p data-i18n="faq.a1">Bebik offers a generous free version with essential tracking features. Premium
+                    unlocks advanced analytics, unlimited history, and PDF reports.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="faq.q2">Does it sync with my partner?</h3>
+                <p data-i18n="faq.a2">Yes! Bebik uses iCloud to seamlessly sync data across all your devices. Just sign
+                    in with the same Apple ID or share data (coming soon).</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="faq.q3">Can I clear data?</h3>
+                <p data-i18n="faq.a3">Absolutely. You have full control over your data and can delete entries or reset
+                    metrics at any time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bottom-cta reveal">
+        <h2 data-i18n="cta.title">Start your parenting journey.</h2>
+        <p data-i18n="cta.subtitle">Join thousands of parents tracking with Bebik today.</p>
+        <div class="app-buttons">
+            <a href="https://apps.apple.com/us/app/bebik-smart-baby-tracker/id6752874960" class="app-store-btn">
+                <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor">
+                    <path
+                        d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z" />
+                </svg>
+                <div class="btn-text">
+                    <span data-i18n="hero.download_pre">Download on the</span>
+                    <span class="btn-store-name" data-i18n="hero.download_store">App Store</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+            <span class="separator">•</span>
+            <a href="support.html" data-i18n="footer.support">Support</a>
+            <span class="separator">•</span>
+            <span data-i18n="footer.copyright">© 2025 Bebik</span>
+        </div>
+    </footer>
+
+    <!-- Scripts for Localization -->
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
